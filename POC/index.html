@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" data-side="retail">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jameenx | Apartments &amp; Commercial Property</title>
+  <meta name="description" content="Jameenx is a property broker in Hyderabad. Apartments, retail floors and office space to buy, rent or lease. Call +91 77026 88776 to arrange a visit.">
+  <meta name="theme-color" content="#061b46">
+  <link rel="icon" href="https://raw.githubusercontent.com/Fazer1010/JameenX/main/POC/favicon.ico" sizes="48x48">
+  <link rel="icon" href="https://raw.githubusercontent.com/Fazer1010/JameenX/main/POC/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="https://raw.githubusercontent.com/Fazer1010/JameenX/main/POC/assets/img/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/Fazer1010/JameenX/main/POC/assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/jameenx.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Compact bar that appears once the hero has scrolled away -->
+  <header class="topbar" data-topbar>
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="Jameenx home">
+        <img class="brand-mark" src="https://raw.githubusercontent.com/Fazer1010/JameenX/main/POC/assets/img/logo.png" alt="" width="500" height="160">
+      </a>
+      <nav class="topbar-nav" aria-label="Main">
+        <a href="retail.html">Residential</a>
+        <a href="commercial.html">Commercial</a>
+        <a class="nav-more" href="invest.html">NRI &amp; investments</a>
+        <a class="nav-more" href="property-care.html">Property care</a>
+        <a class="nav-more" href="insights.html">Insights</a>
+        <a class="nav-more" href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="topbar-actions">
+        <a class="btn btn-dark btn-sm" href="#contact">Book a visit</a>
+        <button type="button" class="menu-btn" data-menu-btn aria-expanded="false" aria-controls="site-menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg><span>Menu</span></button>
+      </div>
+    </div>
+  </header>
+  <!-- Menu for narrower screens; opened by any [data-menu-btn] -->
+  <nav class="menu-panel" id="site-menu" data-menu aria-label="Site" hidden>
+    <a href="retail.html">Residential</a>
+    <a href="commercial.html">Commercial</a>
+    <a href="invest.html">NRI &amp; investments</a>
+    <a href="property-care.html">Property care</a>
+    <a href="insights.html">Insights</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="list-property.html">List your property</a>
+    <a class="menu-call" href="tel:+917702688776"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +91 77026 88776</a>
+  </nav>
+
+  <main id="main">
+    <!-- ============================================================ -->
+    <!-- Hero: the flip sphere (assets/js/flip-sphere.js)              -->
+    <!-- data-side: retail | commercial · data-lighting: golden | sunset | twilight -->
+    <!-- Clicking a building opens data-retail-href / data-commercial-href. -->
+    <!-- ============================================================ -->
+    <div class="hero-wrap" id="top">
+      <section class="h3d" data-hero3d data-side="retail" data-lighting="golden" data-retail-href="retail.html" data-commercial-href="commercial.html" aria-label="Jameenx 3D property showcase">
+        <div class="h3d-sky" aria-hidden="true"><span class="h3d-sky-retail"></span><span class="h3d-sky-commercial"></span><span class="h3d-sky-tint"></span></div>
+        <canvas class="h3d-canvas" data-hero3d-canvas aria-hidden="true"></canvas>
+        <div class="h3d-vignette" aria-hidden="true"></div>
+        <p class="visually-hidden" aria-live="polite" data-hero3d-live></p>
+        <p class="h3d-tip" data-hero3d-tip aria-hidden="true" hidden></p>
+
+        <div class="h3d-overlay">
+          <header class="h3d-header">
+            <a class="brand brand-light" href="#top" aria-label="Jameenx home">
+              <img class="brand-mark" src="https://raw.githubusercontent.com/Fazer1010/JameenX/main/POC/assets/img/logo-light.png" alt="" width="500" height="160">
+            </a>
+            <nav class="h3d-nav" aria-label="Main">
+              <a href="retail.html">Residential</a>
+              <a href="commercial.html">Commercial</a>
+              <a class="nav-more" href="invest.html">NRI &amp; investments</a>
+              <a class="nav-more" href="property-care.html">Property care</a>
+              <a class="nav-more" href="insights.html">Insights</a>
+              <a class="nav-more" href="#about">About</a>
+              <a href="#contact">Contact</a>
+            </nav>
+            <div class="h3d-actions">
+              <button type="button" class="h3d-audio" data-hero3d-audio aria-pressed="false" aria-label="Play ambient breeze">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></svg>
+              </button>
+              <a class="h3d-cta" href="#contact">Book a visit</a>
+              <button type="button" class="menu-btn menu-btn-light" data-menu-btn aria-expanded="false" aria-controls="site-menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg><span>Menu</span></button>
+            </div>
+          </header>
+
+          <!-- The flip switch -->
+          <div class="h3d-switch" role="group" aria-label="Property section">
+            <span class="h3d-switch-thumb" aria-hidden="true"></span>
+            <button type="button" data-hero3d-side="retail" aria-pressed="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg>
+              Residential
+            </button>
+            <button type="button" class="h3d-switch-flip" data-hero3d-flip aria-label="Flip the sphere">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 3-5 5-5-5h10"/><path d="m17 21-5-5-5 5h10"/><path d="M4 12H2"/><path d="M10 12H8"/><path d="M16 12h-2"/><path d="M22 12h-2"/></svg>
+            </button>
+            <button type="button" data-hero3d-side="commercial" aria-pressed="false">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg>
+              Commercial
+            </button>
+          </div>
+
+          <p class="h3d-hint" aria-hidden="true">Drag to turn it · click a building to see its listings</p>
+
+          <div class="h3d-bottom">
+            <div class="h3d-headline">
+              <div class="h3d-copy" data-for="retail">
+                <h1 class="h3d-title">Homes,<br><em>elevated</em></h1>
+                <p class="h3d-desc">Flats to buy or rent in Hyderabad, and large retail floors for brands. Some of what we have never goes up on the portals.</p>
+                <a class="h3d-open" href="retail.html">See the Residential listings</a>
+              </div>
+              <div class="h3d-copy" data-for="commercial">
+                <p class="h3d-title" role="heading" aria-level="1">Business,<br><em>elevated</em></p>
+                <p class="h3d-desc">Office floors and the shops below them, to lease, buy or hold for the rent. On our books now: up to 45,000 sq ft in Gachibowli.</p>
+                <a class="h3d-open" href="commercial.html">See all commercial space</a>
+              </div>
+            </div>
+
+            <div class="h3d-toolbar">
+              <div class="h3d-group" role="group" aria-label="Atmosphere">
+                <button type="button" class="h3d-light" data-hero3d-lighting="golden" aria-pressed="true" aria-label="Golden hour">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                  <span class="h3d-light-label">Golden</span>
+                </button>
+                <button type="button" class="h3d-light" data-hero3d-lighting="sunset" aria-pressed="false" aria-label="Sunset">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10V2"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="m19.07 10.93-1.41 1.41"/><path d="M22 22H2"/><path d="m16 6-4 4-4-4"/><path d="M16 18a4 4 0 0 0-8 0"/></svg>
+                  <span class="h3d-light-label">Sunset</span>
+                </button>
+                <button type="button" class="h3d-light" data-hero3d-lighting="twilight" aria-pressed="false" aria-label="Twilight">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                  <span class="h3d-light-label">Twilight</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================ -->
+    <!-- About                                                         -->
+    <!-- ============================================================ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-head">
+          <h2 class="section-title" id="about-title">About JameenX</h2>
+          <p class="section-lede about-lede">Connecting Global Businesses, Leading Brands &amp; Investors with Exceptional Real Estate.</p>
+        </div>
+        <div class="about-body">
+          <p>JameenX is a premier real estate advisory and consulting firm in Hyderabad, specialising in GCC expansion, corporate office leasing, retail brand expansion, commercial real estate and strategic property investments.</p>
+          <p>We cater to multinational corporations, Global Capability Centres (GCCs), IT companies, international retail brands, developers, institutional investors, HNIs and NRIs seeking premium real estate opportunities in Hyderabad.</p>
+          <p>From Grade-A office spaces, plug-and-play offices, IT parks and built-to-suit corporate campuses to luxury retail showrooms, shopping mall spaces, high-street retail and commercial land, we deliver customised real estate solutions aligned with our clients&rsquo; business objectives.</p>
+          <p>For investors looking to invest in Hyderabad, we curate commercial properties, pre-leased assets, rental income-generating properties and investment opportunities with capital appreciation potential.</p>
+          <p>Our expertise spans Hyderabad&rsquo;s prominent real estate destinations, including Financial District, Nanakramguda, Gachibowli, HITEC City, Madhapur, Kokapet, Neopolis and Jubilee Hills.</p>
+          <p>At JameenX, we go beyond conventional brokerage. Our requirement-driven approach combines strategic property sourcing, market intelligence, commercial evaluation, negotiation and end-to-end transaction support.</p>
+          <p>Whether you are establishing a GCC, expanding your corporate footprint, launching a retail brand or building a real estate investment portfolio, JameenX is your strategic partner for growth.</p>
+          <p class="about-motto">Your Requirements. Our Expertise. Exceptional Opportunities.</p>
+          <p class="about-sign">JameenX &mdash; Your Gateway to Hyderabad&rsquo;s Premium Real Estate.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- What we do                                                    -->
+    <!-- ============================================================ -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="services-title">What we do, on every side of the <em>deal</em></h2>
+        </div>
+        <div class="service-grid">
+          <article class="service">
+            <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+            <h3>Buy</h3>
+            <p>Tell us the area and budget. We check the papers first, then show you only the places that pass.</p>
+          </article>
+          <article class="service">
+            <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></span>
+            <h3>Sell</h3>
+            <p>We price it against what similar places nearby actually sold for, photograph it properly and talk to buyers before they visit.</p>
+            <a class="link-arrow service-link" href="list-property.html">List your property</a>
+          </article>
+          <article class="service">
+            <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg></span>
+            <h3>Lease</h3>
+            <p>Flats, offices and shops. We check out tenants, draw up the agreement and help with the fit-out on commercial space.</p>
+          </article>
+          <article class="service">
+            <span class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span>
+            <h3>Invest &amp; manage</h3>
+            <p>We work out the real yield before you buy. After that we can collect the rent and deal with repairs for you.</p>
+            <a class="link-arrow service-link" href="invest.html">NRI &amp; investments</a>
+            <a class="link-arrow service-link" href="property-care.html">Property care</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- For NRIs and investors (invest.html, property-care.html)      -->
+    <!-- ============================================================ -->
+    <section class="section abroad" aria-labelledby="abroad-title">
+      <div class="container abroad-grid">
+        <div>
+          <h2 class="section-title" id="abroad-title">Own property here, <em>live elsewhere?</em></h2>
+          <p class="section-lede">A lot of our clients are NRIs. We find and check property for you, walk you round it on a video call, and work with your lawyer on the papers. Once it&rsquo;s yours, we can find the tenant and look after the place.</p>
+          <div class="abroad-actions">
+            <a class="btn btn-dark" href="invest.html">NRI &amp; investments</a>
+            <a class="link-arrow" href="property-care.html">Property care</a>
+          </div>
+        </div>
+        <aside class="abroad-card" aria-label="Example: Aparna Cyberzone">
+          <h3>Aparna Cyberzone</h3>
+          <p>2.5 BHK in Nallagandla, already let</p>
+          <dl>
+            <div><dt>Price</dt><dd>&#8377;1.60 Cr</dd></div>
+            <div><dt>Rent</dt><dd>&#8377;45,000/mo</dd></div>
+            <div><dt>Gross yield</dt><dd>3.38%</dd></div>
+          </dl>
+          <a class="link-arrow" href="invest.html?cost=16000000&amp;rent=45000#calculator">Run the numbers</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- Process                                                       -->
+    <!-- ============================================================ -->
+    <section class="section process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" id="process-title">From first look to <em>keys in hand</em></h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">01</span>
+            <h3>Brief</h3>
+            <p>Apartment or office, size, budget, and when you need it.</p>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <h3>Shortlist</h3>
+            <p>We go through the options with you on a call, then you visit the ones worth seeing.</p>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <h3>Negotiate</h3>
+            <p>We negotiate the price, check the title and documents, and tell you where things stand.</p>
+          </li>
+          <li>
+            <span class="step-num">04</span>
+            <h3>Move in</h3>
+            <p>We sort out the handover and the utility transfers, and for offices, the fit-out team.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- How to contact us                                             -->
+    <!-- ============================================================ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-intro">
+          <h2 class="section-title" id="contact-title">Let&rsquo;s find your <em>ground</em></h2>
+          <p class="section-lede">Call us, or leave your details here and we&rsquo;ll call you back.</p>
+          <ul class="contact-list">
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+917702688776">+91 77026 88776</a></li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:neha.khan@sesit.in">neha.khan@sesit.in</a></li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span>Hyderabad, Telangana</span></li>
+          </ul>
+        </div>
+
+        <!-- No backend: the form opens the visitor's mail app, addressed to data-to.
+             Listing pages link here as index.html?enquire=<name>&interest=<value>#contact -->
+        <form class="form" data-enquiry-form data-to="neha.khan@sesit.in" data-subject="Jameenx enquiry" novalidate>
+          <div class="field-row">
+            <label class="field">
+              <span>Name</span>
+              <input type="text" name="name" autocomplete="name" required>
+            </label>
+            <label class="field">
+              <span>Phone</span>
+              <input type="tel" name="phone" autocomplete="tel">
+            </label>
+          </div>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label class="field">
+            <span>I&rsquo;m interested in</span>
+            <select name="interest" data-subject-field>
+              <option value="retail">An apartment</option>
+              <option value="commercial">An office, shop or showroom</option>
+              <option value="selling">Selling a property</option>
+              <option value="invest">Investment advice</option>
+              <option value="care">Someone to manage my property</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" rows="4" data-enquiry-message placeholder="Area, size, budget, timing…"></textarea>
+          </label>
+          <p class="form-error" data-form-error hidden>Please add your name and a valid email.</p>
+          <button type="submit" class="btn btn-clay">Send enquiry
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+          <p class="form-note">This opens your email app with the details filled in, addressed to neha.khan@sesit.in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand" href="#top" aria-label="Jameenx home">
+          <img class="brand-mark" src="https://raw.githubusercontent.com/Fazer1010/JameenX/main/POC/assets/img/logo-light.png" alt="" width="500" height="160">
+        </a>
+        <p class="footer-tag">Property brokers in Hyderabad.</p>
+        <p class="footer-contact"><a href="tel:+917702688776">+91 77026 88776</a> · <a href="mailto:neha.khan@sesit.in">neha.khan@sesit.in</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="retail.html">Residential</a>
+        <a href="commercial.html">Commercial</a>
+        <a href="invest.html">NRI &amp; investments</a>
+        <a href="property-care.html">Property care</a>
+        <a href="insights.html">Insights</a>
+        <a href="list-property.html">List your property</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; <span data-year>2026</span> Jameenx. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- "Talk to us": a floating button that opens a short list of journeys -->
+  <button type="button" class="talk-btn" data-talk-open aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Talk to us</span></button>
+  <dialog class="talk" data-talk aria-labelledby="talk-title">
+    <div class="talk-inner">
+      <button type="button" class="talk-close" data-talk-close aria-label="Close">&times;</button>
+      <h2 id="talk-title">What can we <em>help with?</em></h2>
+      <ul class="talk-list">
+        <li><a href="retail.html">A flat to buy or rent</a></li>
+        <li><a href="commercial.html#brief">Office, shop or showroom space</a></li>
+        <li><a href="invest.html#consult">Investing, or buying from abroad</a></li>
+        <li><a href="property-care.html#request">Someone to look after my property</a></li>
+        <li><a href="list-property.html#list">Selling or letting out my property</a></li>
+      </ul>
+      <p class="talk-foot">Or just call: <a href="tel:+917702688776">+91 77026 88776</a>, or <a href="#contact">write to us</a>.</p>
+    </div>
+  </dialog>
+
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/flip-sphere.js" defer></script>
+</body>
+</html>

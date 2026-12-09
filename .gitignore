@@ -1,0 +1,7 @@
+# Local tooling and notes, not part of the website
+.claude/
+.impeccable/
+graphify-out/
+.graphifyignore
+CLAUDE.md
+PRODUCT.md
